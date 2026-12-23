@@ -1,0 +1,6 @@
+# 工作台 Python 工具的依赖：pip3 install -r requirements.txt
+faster-whisper   # 语音转写（tools/transcribe.py，第一次会自动下 large-v3-turbo 模型，约 1.6 GB）
+numpy
+scipy            # 外录音频对齐（tools/align.py）、程序合成音效（tools/sfx_synth.py）
+Pillow           # 贴纸 / 抠像后处理
+# 可选：pyJianYingDraft   导出剪映草稿（tools/jianying_draft.py）

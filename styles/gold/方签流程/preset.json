@@ -1,0 +1,54 @@
+{
+  "name": "方签流程",
+  "type": "goldTags",
+  "duration": 4,
+  "motion": true,
+  "desc": "方签之间用箭头串起来表示因果 / 递进：前一个出来后，箭头画过去，后一个再浮起",
+  "params": {
+    "items": "是否/有意义|IS IT MEANINGFUL; 世俗标准|WORLDLY STANDARDS",
+    "positions": "26,46; 74,46",
+    "delays": "0.1,0.9",
+    "shape": "square",
+    "theme": "gold",
+    "connector": "solid",
+    "backdrop": "dim",
+    "size": 300
+  },
+  "when": "讲因果 / 递进 / 转化（A 会导致 B、A 其实取决于 B）",
+  "variants": [
+    {
+      "name": "空心三角递进",
+      "motion": true,
+      "desc": "暗底金框方签，中间一个空心金色三角 ▷（「关注痛苦 ▷ 放大痛苦」），可以连着换下一组",
+      "params": {
+        "items": "关注/痛苦|FOCUS; 放大/痛苦|AMPLIFY",
+        "positions": "27,46; 73,46",
+        "delays": "0.1,0.8",
+        "shape": "square",
+        "theme": "frame",
+        "connector": "triangle",
+        "backdrop": "dim",
+        "size": 300
+      }
+    },
+    {
+      "name": "主讲人小窗 + 虚线",
+      "motion": true,
+      "desc": "星空底：左边主讲人金边小窗，右边金底方签用虚线箭头串起来（「痛苦 ⇢ 反求诸己」，下面再冒一个「无聊」）",
+      "params": {
+        "items": "痛苦|PAIN; 反求/诸己|SELF-REFLECTION; 无聊|BOREDOM",
+        "positions": "26,52; 74,52; 50,65",
+        "delays": "0.4,1.1,1.9",
+        "shape": "square",
+        "theme": "gold",
+        "connector": "dashed",
+        "backdrop": "star",
+        "pip": true,
+        "pipX": 50,
+        "pipY": 24,
+        "pipW": 44,
+        "size": 250
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "图标翻转过场",
+  "type": "logoFlip",
+  "duration": 4.9,
+  "motion": true,
+  "desc": "右下角弹出白色圆角图标方块（5 帧，先慢后快，没有回弹）；到 flipAt 方块先正面放大到 2 倍多、往画面中间飞（第 4~5 帧），第 6 帧绕竖轴转成一条细线，第 7 帧白色背面盖住大半，第 8 帧铺满全屏（共 0.27 秒），接下一个同底色的画面",
+  "params": {
+    "icon": "media/icons/icon1.png",
+    "iconScale": 0.86,
+    "size": 230,
+    "radius": 30,
+    "x": 80,
+    "y": 73,
+    "popAt": 2.0,
+    "flipAt": 4.0,
+    "flipDur": 0.27,
+    "backColor": "#f6f7f9"
+  },
+  "when": "开场口播 → 白底讲解页（目录 / 图示 / 卡片页）的过场：图标在念到主题词后弹出，一句话说完时翻转；backColor 和下一页底色一致。flipAt 设 0 就只当图标角标用"
+}

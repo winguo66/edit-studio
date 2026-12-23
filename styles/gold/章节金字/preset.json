@@ -1,0 +1,21 @@
+{
+  "name": "章节金字",
+  "type": "chapterGold",
+  "duration": 2.8,
+  "params": {
+    "asset": "s",
+    "from": 36.4,
+    "blur": 18,
+    "dim": 0.45,
+    "zoom": 1.06,
+    "kicker": "#1/4",
+    "title": "听众为先",
+    "sub": "AUDIENCE FIRST",
+    "fontSize": 170,
+    "letterSpacing": 0.12,
+    "y": 46
+  },
+  "motion": true,
+  "desc": "章节开头：一段相关画面（比如被分析的人在演讲）模糊 + 压暗 + 缓推当背景，金色宋体大字逐字浮起，序号 #N/总数 先渐显、英文最后浮上来；结尾淡出。替换原来偏蓝的「章节标题卡」",
+  "when": "进入第 N 个大论点（#N/总数），这一句隐藏字幕；背景用和本章相关的素材（asset + from），没有就用主讲人画面"
+}

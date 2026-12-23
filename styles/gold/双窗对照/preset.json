@@ -1,0 +1,14 @@
+{
+  "name": "双窗对照",
+  "type": "dualWindow",
+  "duration": 4,
+  "motion": true,
+  "desc": "星空底上两个金边窗口：左边主讲人，右边一段电影画面 / 图片，右窗上压一个金色关键词（「反人性」）",
+  "params": {
+    "image": "media/xw/scene.jpg",
+    "text": "反人性",
+    "fontSize": 110,
+    "y": 28
+  },
+  "when": "讲到一个概念时拿一段画面来对照（「就像这个画面里……」），比直接切 B roll 更有「讲解」感"
+}

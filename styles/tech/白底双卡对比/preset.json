@@ -1,0 +1,9 @@
+{
+  "name": "白底双卡对比",
+  "type": "techCompareLight",
+  "duration": 5,
+  "motion": true,
+  "desc": "浅灰白底两张白卡：图标 + 名字 + 一句说明 + 绿 ✓ / 红 ✕ 胶囊，下面一行粗体结论（下划线）",
+  "params": {},
+  "when": "「A 能做到、B 做不到」：产品 / 方案 / 做法之间的对比"
+}

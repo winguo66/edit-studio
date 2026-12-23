@@ -1,0 +1,11 @@
+{
+  "name": "名言卡",
+  "type": "techQuote",
+  "duration": 5,
+  "motion": true,
+  "desc": "深色底大段引言，几个关键词蓝色，引言先灰后亮；下面圆头像 + 窄体人名",
+  "params": {
+    "avatar": "media/icons/icon2.png"
+  },
+  "when": "引用名人 / 书里的一句话来佐证观点"
+}

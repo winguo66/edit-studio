@@ -1,0 +1,126 @@
+{
+  "name": "圆章",
+  "type": "medallions",
+  "duration": 5,
+  "desc": "深青蓝渐变圆章 + 细金边 + 外圈金色光晕 + 金色宋体；数量随意（逗号分隔），说到哪个出现哪个",
+  "params": {
+    "items": "幸福,痛苦",
+    "subs": "HAPPINESS,PAIN",
+    "positions": "26,64;74,64",
+    "delays": "0,1.5",
+    "size": 290
+  },
+  "motion": true,
+  "when": "列选项 / 对比（上升）；因果递进（箭头链）；两个状态来回拉扯（钟摆）；四字短语（两行字，用 / 换行）",
+  "variants": [
+    {
+      "name": "上升",
+      "motion": true,
+      "desc": "深青蓝圆章 + 细金边 + 金字，按口播依次从画面底部升起",
+      "duration": 5,
+      "params": {
+        "items": "幸福,痛苦",
+        "subs": "HAPPINESS,PAIN",
+        "positions": "26,64;74,64",
+        "delays": "0,1.5",
+        "size": 290
+      }
+    },
+    {
+      "name": "箭头链",
+      "motion": true,
+      "desc": "圆章之间画黄色虚线箭头：先画箭头，下一个圆章再淡入",
+      "duration": 4.5,
+      "params": {
+        "items": "痛苦,自由,无聊",
+        "subs": "PAIN,FREE,BOREDOM",
+        "positions": "17,66;50,66;83,66",
+        "delays": "0,1.2,2.6",
+        "size": 210,
+        "enter": "fade",
+        "connect": "arrow"
+      }
+    },
+    {
+      "name": "钟摆",
+      "motion": true,
+      "desc": "两个圆章，中间一个白色三角在两者之间来回摆，方向跟着翻转",
+      "duration": 4.5,
+      "params": {
+        "items": "痛苦,无聊",
+        "subs": "PAIN,BOREDOM",
+        "positions": "19,64;81,64",
+        "delays": "0,0",
+        "size": 290,
+        "enter": "rise",
+        "pointer": "pendulum",
+        "pointerPeriod": 2.4
+      }
+    },
+    {
+      "name": "两行字",
+      "motion": true,
+      "desc": "圆章里两行字（用 / 换行），依次从下往上升起",
+      "duration": 4,
+      "params": {
+        "items": "想要/得到,获得/瞬间",
+        "subs": "WANT,MOMENT",
+        "positions": "23,63;77,63",
+        "delays": "0,1.2",
+        "size": 310
+      }
+    },
+    {
+      "name": "暗底金边",
+      "motion": true,
+      "desc": "近黑底 + 金边 + 金字的圆章，左右各一个压在口播画面上（「痛苦 PAIN」「大前提 PREMISE」）",
+      "params": {
+        "items": "痛苦,大前提",
+        "subs": "PAIN,PREMISE",
+        "positions": "22,30;78,30",
+        "delays": "0,0.8",
+        "size": 280,
+        "fillTop": "#2a241b",
+        "fillBottom": "#0f0c08",
+        "textStyle": "gold"
+      },
+      "duration": 4
+    },
+    {
+      "name": "奶黄实心",
+      "motion": true,
+      "desc": "奶黄实心圆章 + 深色字，一排依次出现（「无聊 → 杀时间 → 痛苦 → 转移注意力」）",
+      "params": {
+        "items": "无聊,杀时间,痛苦,转移/注意力",
+        "subs": "BOREDOM,KILLING TIME,PAIN,DIVERTING",
+        "positions": "14,40;38,40;62,40;86,40",
+        "delays": "0,0.6,1.2,1.8",
+        "size": 230,
+        "fillTop": "#fff6c8",
+        "fillBottom": "#ecd27e",
+        "borderColor": "#fff3c4",
+        "glowColor": "rgba(255,232,150,0.45)",
+        "textStyle": "dark"
+      },
+      "duration": 4
+    },
+    {
+      "name": "紫色玻璃球",
+      "motion": true,
+      "desc": "深紫色玻璃质感圆章 + 白字，左右各一个（「反人性」「变得更好」）",
+      "params": {
+        "items": "反人性,变得更好",
+        "subs": "ANTI-NATURE,BECOME BETTER",
+        "positions": "27,44;73,44",
+        "delays": "0,0.7",
+        "size": 260,
+        "fillTop": "#9b5cc4",
+        "fillBottom": "#3e1858",
+        "borderColor": "#d9b8ef",
+        "glowColor": "rgba(170,110,220,0.45)",
+        "textStyle": "white"
+      },
+      "duration": 4
+    }
+  ]
+}

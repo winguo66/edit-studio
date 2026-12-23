@@ -1,0 +1,14 @@
+{
+  "name": "名言条",
+  "type": "quoteBar",
+  "duration": 4,
+  "motion": false,
+  "desc": "圆形黑白人像（白边、蓝底）压在白线圆角框左端，框里两行白色宋体名言，淡入",
+  "when": "引用某位名人的原话（人像图片放进项目 media/，在参数里填路径）",
+  "params": {
+    "text": "人生就像钟摆一样/在痛苦与无聊之间来回摆动",
+    "fontSize": 50,
+    "portraitSize": 210,
+    "y": 60
+  }
+}

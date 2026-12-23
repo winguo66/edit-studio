@@ -1,0 +1,44 @@
+{
+  "name": "人物资料页",
+  "type": "profilePage",
+  "duration": 4.5,
+  "motion": true,
+  "desc": "白色方格纸 + 顶部超大字母人名 + 黑白人像 + 斜体名言逐字由浅变黑；红色版整页横向动态模糊甩入并加英文",
+  "when": "介绍一个人物 + 他的观点（最好有抠好的人像 PNG）；同一人物第二次出现用红色版",
+  "params": {
+    "word": "LEFT",
+    "color": "#0f4aa8",
+    "quote": "当一个人为了一个宏大的、/有价值的远期目标，/去忍耐当下的痛苦时，",
+    "enter": "cut",
+    "fontSize": 50
+  },
+  "variants": [
+    {
+      "name": "蓝·硬切",
+      "motion": true,
+      "desc": "白色方格纸 + 顶部超大蓝色字母人名 + 黑白人像 + 斜体名言逐字由浅变黑，硬切出现",
+      "duration": 4.5,
+      "params": {
+        "word": "LEFT",
+        "color": "#0f4aa8",
+        "quote": "当一个人为了一个宏大的、/有价值的远期目标，/去忍耐当下的痛苦时，",
+        "enter": "cut",
+        "fontSize": 50
+      }
+    },
+    {
+      "name": "红·甩入",
+      "motion": true,
+      "desc": "资料页的红色版，整页带横向动态模糊「甩」进来，名言下面加斜体英文",
+      "duration": 4.5,
+      "params": {
+        "word": "LEFT",
+        "color": "#e60012",
+        "quote": "你要屈服你内心的恶魔，/成为一个强大而温和的人。",
+        "english": "You must submit to your inner demon",
+        "enter": "smear",
+        "fontSize": 50
+      }
+    }
+  ]
+}

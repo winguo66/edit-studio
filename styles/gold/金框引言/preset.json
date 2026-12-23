@@ -1,0 +1,29 @@
+{
+  "name": "金框引言",
+  "type": "goldQuote",
+  "duration": 3.5,
+  "motion": true,
+  "desc": "纯黑稀疏点阵底：一根发光金线框（中段偏白亮，往里一圈细虚线，右上 / 左下小圆角），左上 / 右下粗胖浅金引号带光晕，框线在引号处断开；中间金属质感仿宋（中间一道亮白高光），整组从下面浮上来",
+  "params": {
+    "text": "矛盾是永远存在的",
+    "fontSize": 76,
+    "y": 45,
+    "backdrop": "black",
+    "letterSpacing": 0.12
+  },
+  "when": "一段讲完落一句结论 / 金句（「矛盾是永远存在的」「让你知道你不是一个人」）",
+  "variants": [
+    {
+      "name": "压在画面上",
+      "motion": true,
+      "desc": "同样的金框引言，不换星空底，直接压暗原画面浮在上面",
+      "params": {
+        "text": "让你知道/你不是一个人",
+        "fontSize": 70,
+        "y": 45,
+        "backdrop": "dim",
+        "letterSpacing": 0.12
+      }
+    }
+  ]
+}

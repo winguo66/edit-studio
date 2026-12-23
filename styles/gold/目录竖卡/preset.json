@@ -1,0 +1,18 @@
+{
+  "name": "目录竖卡",
+  "type": "goldTags",
+  "duration": 4,
+  "motion": true,
+  "desc": "星空底上一排细金框长竖卡（顶上一行小英文，中间竖排金字），像目录一样列出接下来要讲的几部分",
+  "params": {
+    "items": "痛苦法|PAIN; 逃避法|AVOID; 意义法|MEANING; 真爱法|TRUE LOVE",
+    "positions": "17,44; 39,44; 61,44; 83,44",
+    "delays": "0.1,0.3,0.5,0.7",
+    "shape": "tall",
+    "theme": "frame",
+    "backdrop": "star",
+    "size": 340,
+    "enterDur": 0.5
+  },
+  "when": "开场后说「我会从这几个方面讲」：一次列出全部章节；后面每章开头用章节标题卡"
+}

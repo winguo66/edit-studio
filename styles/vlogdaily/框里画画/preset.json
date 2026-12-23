@@ -1,0 +1,17 @@
+{
+  "name": "框里画画",
+  "type": "vlogFrameCanvas",
+  "duration": 2.6,
+  "motion": true,
+  "desc": "把画面里现成的形状（挡风玻璃 / 车窗 / 门框 / 窗户 / 屏幕）当画布：一个个画出彩色线稿图标，只在框里出现；一行字沿着框边的弧线逐字排开",
+  "when": "讲「一直在想 / 一直在等 / 脑子里装满了…」这类内心活动时，窗外 / 天空就是脑内画面；拍摄时多留带框的构图（车窗、门、窗）",
+  "params": {
+    "frame": "0,0 100,0 100,36 80,38 62,47 40,49 20,47 0,45",
+    "arcText": "脑子里装着的那些「以后再说」",
+    "arc": "4,16 50,6 96,12",
+    "fontSize": 56,
+    "icons": "house, doc, phone, laptop, clock, medal, plane, book, cup, music, camera, star",
+    "seed": 7,
+    "iconSize": 150
+  }
+}

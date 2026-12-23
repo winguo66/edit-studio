@@ -1,0 +1,30 @@
+{
+  "name": "章节卡",
+  "type": "techChapter",
+  "duration": 2.6,
+  "motion": true,
+  "desc": "深色底（带极淡点阵）+ 窄体粗白字标题 + 下面一行蓝色「STRATEGY #1」。入场：上一个画面只剩一个倒三角，三角往上缩成一个点，深色底从两边合拢（0.3 秒），标题微缩放淡入，副标题晚 0.25 秒",
+  "params": {
+    "title": "先进门再说",
+    "sub": "STRATEGY #1",
+    "wipe": "v",
+    "titleSize": 110,
+    "y": 46
+  },
+  "when": "每讲一个新的大点 / 策略 / 能力前插 2~3 秒：标题用一句短话，副标题写「第 N 点」「STRATEGY #N」",
+  "variants": [
+    {
+      "name": "竖线收拢 + 斜线",
+      "desc": "上一个画面先收成中间一条竖带 → 一根白竖线 → 竖线缩没，一根白横线从中间展开再淡掉；标题上方小图标，背景几条橙色细斜线慢慢划过",
+      "params": {
+        "title": "口播剪辑",
+        "sub": "CASE #1",
+        "wipe": "line",
+        "streaks": true,
+        "icon": "media/icons/app1.png",
+        "titleSize": 110,
+        "y": 46
+      }
+    }
+  ]
+}

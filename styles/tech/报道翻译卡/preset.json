@@ -1,0 +1,24 @@
+{
+  "name": "报道翻译卡",
+  "type": "articleZh",
+  "duration": 4,
+  "when": "引用英文报道 / 文章里的某一句时（观众是中国观众）：整页英文原文，先给整页 0.6 秒再推近到关键句，关键句的英文擦掉变成中文，再刷荧光笔。替代「推进 + 荧光笔」压英文截图的做法",
+  "motion": "整页英文淡入（0.25s）→ 停 0.6s → 0.5s 推近到关键句 → 关键句英文从左往右擦掉、中文露出（0.45s）→ 荧光笔从左往右刷过中文（0.5s）→ 结尾 0.25s 淡出",
+  "params": {
+    "source": "THE DAILY SAMPLE",
+    "headline": "A quiet morning in the city",
+    "heading": "The first train",
+    "paras": "The first train leaves before sunrise. Most of the seats are empty, and the driver knows every regular by sight. By seven o’clock there is no room left to stand, and the quiet morning is over.",
+    "key": "there is no room left to stand",
+    "zh": "连站的地方都没有了",
+    "fontSize": 30,
+    "lineHeight": 1.75,
+    "zoom": 1.9,
+    "hold": 0.6,
+    "zoomDur": 0.5,
+    "eraseDelay": 0.15,
+    "eraseDur": 0.45,
+    "hlDelay": 0.1,
+    "hlDur": 0.5
+  }
+}

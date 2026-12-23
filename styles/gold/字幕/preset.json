@@ -1,0 +1,23 @@
+{
+  "name": "字幕",
+  "type": "subtitles",
+  "desc": "阿里妈妈数黑体白字 + 右下 3px 实心硬投影，无描边，硬切出现",
+  "motion": false,
+  "when": "全片字幕；新项目选这个风格包会自动套用",
+  "params": {
+    "font": "shuhei",
+    "weight": "400",
+    "fontSize": 60,
+    "color": "#ffffff",
+    "letterSpacing": 0.06,
+    "y": 23,
+    "maxWidth": 92,
+    "strokeWidth": 0,
+    "strokeColor": "#000000",
+    "shadow": 4,
+    "hardShadow": 3,
+    "box": false,
+    "boxOpacity": 0.45,
+    "animate": "none"
+  }
+}

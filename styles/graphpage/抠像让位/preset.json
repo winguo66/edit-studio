@@ -1,0 +1,34 @@
+{
+  "name": "抠像让位",
+  "type": "tzPage",
+  "duration": 6,
+  "motion": true,
+  "desc": "说完上一句，人被抠出来留在原位，身后的房间 0.2 秒换成深色水印墙 + 图解页；人同时往前推近约 1.15 倍（0.4 秒），然后缩小、往角落淡出，角落弹出圆形头像小窗继续讲，图解页成为主画面。进出都有过程，不像硬切。",
+  "params": {
+    "enterCutout": true,
+    "exitCutout": false,
+    "label": "GOING GLOBAL",
+    "title": "标题写在\n这里",
+    "image": "media/tz/news.png",
+    "frames": "media/cutout/tz_demo",
+    "frameCount": 210
+  },
+  "when": "口播进入要「画出来」的一段（截图、数据、流程，5~20 秒）时用；进场只用一次让位，后面换页不再重复。和「抠像回场」成对用：进图解页用这个，出来用回场。抠像帧要覆盖整段（cutout-overlay.mjs）。",
+  "variants": [
+    {
+      "name": "左下小人",
+      "desc": "内容在左就放右下。头像从来不挡信息。",
+      "params": {
+        "enterCutout": true,
+        "exitCutout": false,
+        "avatarSide": "bl",
+        "label": "GOING GLOBAL",
+        "title": "标题写在\n这里",
+        "image": "media/tz/news.png",
+        "frames": "media/cutout/tz_demo",
+        "frameCount": 210,
+        "avatarShape": "cutout"
+      }
+    }
+  ]
+}

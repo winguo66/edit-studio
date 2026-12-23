@@ -1,0 +1,17 @@
+{
+  "name": "抠像回场",
+  "type": "tzPage",
+  "duration": 4,
+  "motion": true,
+  "desc": "抠像让位的反向：圆头像先收起，人以抠像从侧面滑进来、站在图解页前（图解页压暗一点），0.5 秒后图解页淡出，露出真实房间，人和下面的口播画面完全重合，无缝回到口播。观众感觉人是从图里走出来的。",
+  "params": {
+    "enterCutout": false,
+    "exitCutout": true,
+    "label": "GOING GLOBAL",
+    "title": "标题写在\n这里",
+    "image": "media/tz/news.png",
+    "frames": "media/cutout/tz_demo",
+    "frameCount": 210
+  },
+  "when": "图解页讲完、回到口播的那一刻。同一个 tzPage 动效里把 exitCutout 打开即可（进场开 enterCutout 就是「抠像让位」，两个一起开 = 完整一段）。出场时长默认 1 秒，要在下一句开口前结束。"
+}

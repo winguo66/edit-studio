@@ -1,0 +1,9 @@
+{
+  "name": "手写标注",
+  "type": "techHandwrite",
+  "duration": 5,
+  "motion": true,
+  "desc": "手写字从左往右一笔一笔写出来，下面一条浅蓝线 + 一行蓝色小字说明",
+  "params": {},
+  "when": ""
+}

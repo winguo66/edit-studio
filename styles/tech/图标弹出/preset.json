@@ -1,0 +1,9 @@
+{
+  "name": "图标弹出",
+  "type": "techIconPop",
+  "duration": 3,
+  "motion": true,
+  "desc": "口播时一圈 App 图标在人周围一个个弹出（白色圆角底 + 阴影），轻轻浮动",
+  "params": {},
+  "when": "列举一串产品 / 工具 / App 时"
+}

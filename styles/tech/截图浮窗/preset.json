@@ -1,0 +1,9 @@
+{
+  "name": "截图浮窗",
+  "type": "techScreenshot",
+  "duration": 4,
+  "motion": true,
+  "desc": "深色底上浮着一张文章 / 网页截图（白边 + 阴影），弹进来后慢慢推近",
+  "params": {},
+  "when": "引用新闻、报告、网页、数据来源时"
+}

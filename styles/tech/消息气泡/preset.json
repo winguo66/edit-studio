@@ -1,0 +1,9 @@
+{
+  "name": "消息气泡",
+  "type": "techBubble",
+  "duration": 2.5,
+  "motion": true,
+  "desc": "口播时旁边弹出一条灰色聊天气泡（发送人 + 字母头像），从左下角弹出",
+  "params": {},
+  "when": "讲到别人说过的一句话 / 聊天记录时"
+}

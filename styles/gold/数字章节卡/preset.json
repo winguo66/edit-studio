@@ -1,0 +1,17 @@
+{
+  "name": "数字章节卡",
+  "type": "numberCard",
+  "duration": 2.5,
+  "motion": false,
+  "desc": "半透明灰白大号数字（03）在后，金黄宋体标题 + 细字距英文在前；紧跟胶片烧灼转场，硬切出现",
+  "when": "列举「第几点」时每点的开头（和「存在即受苦标题」二选一：数字卡更轻、标题卡更隆重）",
+  "params": {
+    "number": "03",
+    "title": "尽量诚实",
+    "sub": "AS HONEST AS POSSIBLE",
+    "numberSize": 640,
+    "titleSize": 118,
+    "subSize": 30,
+    "y": 40
+  }
+}

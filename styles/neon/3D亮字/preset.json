@@ -1,0 +1,31 @@
+{
+  "name": "3D亮字",
+  "type": "qzGlowText",
+  "duration": 1.65,
+  "motion": true,
+  "desc": "奶白（#feffe6）思源黑粗字铺满一行、外面一圈暖白柔光，藏在人身后；逐字从下方带模糊升上来，相邻字隔 2~3 帧，每个字 5 帧到位。放在抠像前景（cutoutLayer，track 3）下面的 track 2。",
+  "params": {
+    "text": "AI用AI",
+    "fontSize": 380,
+    "y": 21,
+    "width": 98,
+    "glow": 1.2
+  },
+  "when": "开场打招呼 / 点题的一个词，念到这个词时升起；字藏在人身后要配 cutoutLayer。一条片子一两次。",
+  "variants": [
+    {
+      "name": "渐隐白字",
+      "desc": "",
+      "params": {
+        "text": "给白领的",
+        "color": "#ffffff",
+        "fade": "bottom",
+        "fontSize": 300,
+        "width": 94,
+        "y": 22,
+        "glow": 1,
+        "stagger": 0.05
+      }
+    }
+  ]
+}

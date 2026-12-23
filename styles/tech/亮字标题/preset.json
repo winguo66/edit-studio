@@ -1,0 +1,41 @@
+{
+  "name": "亮字标题",
+  "type": "glowTitle",
+  "duration": 4.6,
+  "motion": true,
+  "desc": "窄体粗白字（DIN Condensed）+ 一圈柔光，一行铺满画面宽度；字母乱序一个个「闪亮」——第 1 帧半透明偏灰、第 2 帧全亮，相邻字母隔约 2.2 帧（一行 6 个字母 0.37 秒）。",
+  "params": {
+    "text": "HELLO",
+    "font": "dinc",
+    "fontSize": 430,
+    "color": "#ffffff",
+    "glow": 1.4,
+    "y": 17,
+    "width": 90,
+    "delay": 0.1,
+    "spread": 0.22,
+    "seed": 3,
+    "exitDur": 0
+  },
+  "when": "要强调一个关键词的时候：开场点题、讲到核心概念 / 产品名 / 结论词都可以，念到这个词时亮起。每行 4~6 个字母最好看；想让字藏在人身后就配一层 cutoutLayer（抠像前景，track 3），上一行 track 2、下一行 track 4。分组里写 srcTimes: true，delay 就能按「这一行从第几秒念到这个词」填",
+  "variants": [
+    {
+      "name": "彩色字母",
+      "desc": "同样乱序闪亮，但每个字母一种颜色，放在人身后",
+      "params": {
+        "text": "HELLO",
+        "font": "dinc",
+        "fontSize": 430,
+        "color": "#ffffff",
+        "glow": 0.6,
+        "y": 17,
+        "width": 90,
+        "delay": 0.1,
+        "spread": 0.22,
+        "seed": 3,
+        "exitDur": 0,
+        "colors": "#4285F4,#EA4335,#FBBC05,#34A853"
+      }
+    }
+  ]
+}

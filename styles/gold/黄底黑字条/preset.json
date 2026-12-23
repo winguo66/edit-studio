@@ -1,0 +1,13 @@
+{
+  "name": "黄底黑字条",
+  "type": "highlightBox",
+  "duration": 3,
+  "motion": true,
+  "desc": "浅金横向渐变圆角条（#f4ebb3→#e8d481→#ddc150，亮边 + 柔光），深橄榄灰字微右倾、字距约 0.6 字，从下方 0.25 秒升上来",
+  "when": "成语 / 古语 / 需要强调的一句原文",
+  "params": {
+    "text": "畏威不畏德",
+    "fontSize": 88,
+    "y": 60
+  }
+}

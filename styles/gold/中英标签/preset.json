@@ -1,0 +1,49 @@
+{
+  "name": "中英标签",
+  "type": "labelTag",
+  "duration": 3,
+  "motion": false,
+  "desc": "斜体宋体中文 + 下方白色斜体英文，硬切出现",
+  "when": "二分法（物理 vs 精神、外在 vs 内在），两个变体成对放在人物两侧",
+  "params": {
+    "text": "精神",
+    "sub": "MENTAL",
+    "variant": "cream",
+    "x": 77,
+    "y": 20,
+    "fontSize": 120,
+    "subSize": 40
+  },
+  "variants": [
+    {
+      "name": "奶黄",
+      "motion": false,
+      "desc": "奶黄斜体宋体 + 白色斜体英文，硬切出现（和「物理标签」成对）",
+      "duration": 3,
+      "params": {
+        "text": "精神",
+        "sub": "MENTAL",
+        "variant": "cream",
+        "x": 77,
+        "y": 20,
+        "fontSize": 120,
+        "subSize": 40
+      }
+    },
+    {
+      "name": "青蓝渐变",
+      "motion": false,
+      "desc": "青蓝渐变斜体宋体 + 白色斜体英文，硬切出现（和「精神标签」成对）",
+      "duration": 3,
+      "params": {
+        "text": "物理",
+        "sub": "PHYSICAL",
+        "variant": "teal",
+        "x": 23,
+        "y": 20,
+        "fontSize": 120,
+        "subSize": 40
+      }
+    }
+  ]
+}

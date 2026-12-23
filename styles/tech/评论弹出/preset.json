@@ -1,0 +1,9 @@
+{
+  "name": "评论弹出",
+  "type": "techComments",
+  "duration": 3.5,
+  "motion": true,
+  "desc": "白色评论卡在画面四周一张张弹出、叠起来",
+  "params": {},
+  "when": "「评论区好多人问……」「大家最常见的疑问是……」"
+}

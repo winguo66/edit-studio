@@ -1,0 +1,19 @@
+{
+  "name": "词典卡",
+  "type": "vlogDefine",
+  "duration": 3.4,
+  "motion": true,
+  "desc": "半透明玻璃卡：英文词逐字浮起 + 音标打字出现 + 词性框 + 横线画出 + 中英释义；右侧竖排中文收尾，结尾词会换；中间一颗手绘爱心画出来后裂成两半",
+  "when": "想把一个概念讲清楚又带点情绪：心理 / 状态 / 关系类的词（拖延、内耗、讨好、半心半意…），先给定义再用图标把感受画出来；结尾词的替换适合「A 还是 B」的对照",
+  "params": {
+    "word": "overthinking",
+    "phonetic": "/ˌoʊvərˈθɪŋkɪŋ/",
+    "pos": "noun",
+    "zh": "想得太多；过度思虑",
+    "en": "thinking about something too much, for too long",
+    "side": "脑子还停在",
+    "ends": "昨天／明天",
+    "icon": "heartBreak",
+    "breakAt": 0.55
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "金边头像",
+  "type": "avatar",
+  "duration": 3.8,
+  "desc": "主讲人圆形实时小窗 + 奶金色细边，放在字幕左边；配合 B-roll 用",
+  "params": {
+    "x": 11,
+    "y": 75.5,
+    "size": 170,
+    "ringColor": "#f1e2b3",
+    "ringWidth": 4,
+    "zoom": 1.35,
+    "focusX": 50,
+    "focusY": 25,
+    "enterDur": 0
+  },
+  "motion": false,
+  "when": "开头钩子或 B-roll 期间：主讲人圆形小窗放在字幕左边"
+}

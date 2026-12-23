@@ -1,0 +1,9 @@
+{
+  "name": "步骤流程",
+  "type": "techSteps",
+  "duration": 5,
+  "motion": true,
+  "desc": "深色底：窄体斜标题一步一步出现，中间虚线箭头往下连，每步下面一行灰色说明",
+  "params": {},
+  "when": "讲「先 A → 再 B → 最后 C」的流程 / 方法论"
+}

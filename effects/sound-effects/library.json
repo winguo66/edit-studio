@@ -1,0 +1,180 @@
+{
+  "note": "剪映里的音效，只记名字，在剪映里搜名字就能找到。",
+  "sounds": [
+    {
+      "name": "悬疑声",
+      "source": "剪映",
+      "category": "悬念",
+      "scene": "抛出疑问、反转之前",
+      "confirmed": false
+    },
+    {
+      "name": "紧张（马上有大事要发生了）",
+      "source": "剪映",
+      "category": "悬念",
+      "scene": "开场钩子、大事件之前的铺垫",
+      "confirmed": false
+    },
+    {
+      "name": "叮咚（紧张）",
+      "source": "剪映",
+      "category": "悬念",
+      "scene": "紧张感的提示",
+      "confirmed": false
+    },
+    {
+      "name": "叮",
+      "source": "剪映",
+      "category": "提示",
+      "scene": "金句 / 结论出现",
+      "confirmed": false
+    },
+    {
+      "name": "提示音",
+      "source": "剪映",
+      "category": "提示",
+      "scene": "一般提示",
+      "confirmed": false
+    },
+    {
+      "name": "Pling",
+      "source": "剪映",
+      "category": "提示",
+      "scene": "轻巧的关键词出现",
+      "confirmed": false
+    },
+    {
+      "name": "鼠标单击",
+      "source": "剪映",
+      "category": "提示",
+      "scene": "界面 / 点击类画面",
+      "confirmed": false
+    },
+    {
+      "name": "鼠标敲击声",
+      "source": "剪映",
+      "category": "提示",
+      "scene": "打字 / 操作电脑画面",
+      "confirmed": false
+    },
+    {
+      "name": "综艺Ding",
+      "source": "剪映",
+      "category": "提示",
+      "scene": "俏皮的提示、结尾提问",
+      "confirmed": false
+    },
+    {
+      "name": "啵1",
+      "source": "剪映",
+      "category": "弹出",
+      "scene": "小元素弹出",
+      "confirmed": false
+    },
+    {
+      "name": "啵2",
+      "source": "剪映",
+      "category": "弹出",
+      "scene": "圆章 / 图标弹出",
+      "confirmed": false
+    },
+    {
+      "name": "弹出1",
+      "source": "剪映",
+      "category": "弹出",
+      "scene": "文字条、卡片弹出",
+      "confirmed": false
+    },
+    {
+      "name": "嗖咻",
+      "source": "剪映",
+      "category": "关键词",
+      "scene": "关键词出现",
+      "confirmed": true
+    },
+    {
+      "name": "嗖嗖",
+      "source": "剪映",
+      "category": "转场",
+      "scene": "转场（进入下一点、大段落切换）",
+      "confirmed": true
+    },
+    {
+      "name": "唰",
+      "source": "剪映",
+      "category": "转场",
+      "scene": "胶片烧灼等闪切转场",
+      "confirmed": false
+    },
+    {
+      "name": "综艺咚咚两声鼓点转场音效",
+      "source": "剪映",
+      "category": "转场",
+      "scene": "段落之间的鼓点转场",
+      "confirmed": false
+    },
+    {
+      "name": "咚",
+      "source": "剪映",
+      "category": "强调",
+      "scene": "重要的词砸下来",
+      "confirmed": false
+    },
+    {
+      "name": "太鼓-咚咚",
+      "source": "剪映",
+      "category": "开场",
+      "scene": "视频开始、准备开讲（进入正题）",
+      "confirmed": true
+    },
+    {
+      "name": "Tom鼓",
+      "source": "剪映",
+      "category": "强调",
+      "scene": "节奏型强调",
+      "confirmed": false
+    },
+    {
+      "name": "小鼓提示",
+      "source": "剪映",
+      "category": "关键词",
+      "scene": "关键词出现（也可以用在列举、数字）",
+      "confirmed": true
+    },
+    {
+      "name": "综艺duang音效",
+      "source": "剪映",
+      "category": "强调",
+      "scene": "夸张 / 好笑的强调",
+      "confirmed": false
+    },
+    {
+      "name": "一滴水滴",
+      "source": "剪映",
+      "category": "金句",
+      "scene": "说金句、结论的时候",
+      "confirmed": true
+    },
+    {
+      "name": "啵",
+      "source": "剪映（从 raw_sx.mp3 截出）",
+      "category": "关键词",
+      "scene": "关键词出现",
+      "confirmed": true
+    }
+  ],
+  "pairing": {
+    "胶片烧灼": "唰",
+    "章节标题卡": "太鼓-咚咚",
+    "章节金字": "太鼓-咚咚",
+    "两侧巨字": "咚",
+    "两侧巨字·横排": "综艺duang音效",
+    "关键词横字": "Pling",
+    "关键词横字·整行宽距标题": "综艺Ding",
+    "圆章": "啵2",
+    "金字横牌": "叮",
+    "黄底黑字条": "弹出1",
+    "数字章节卡": "小鼓提示",
+    "名言条": "一滴水滴"
+  }
+}

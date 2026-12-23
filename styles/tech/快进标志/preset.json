@@ -1,0 +1,11 @@
+{
+  "name": "快进标志",
+  "type": "techFastForward",
+  "duration": 1.2,
+  "motion": true,
+  "desc": "画面正中一个大黑色 ▶▶，录屏加速 / 跳过等待时挂着（素材本身要同时加速）。",
+  "params": {
+    "color": "#ffffff"
+  },
+  "when": "AI 在跑、上传、加载这种等待画面加速播放时"
+}

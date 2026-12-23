@@ -1,0 +1,9 @@
+{
+  "name": "胶片烧灼",
+  "type": "filmBurn",
+  "duration": 0.27,
+  "desc": "段落切换的橙白闪光转场，约 8 帧，居中放在切点上",
+  "params": {},
+  "motion": true,
+  "when": "段落切换、跳剪：放在切点正中，约 8 帧"
+}

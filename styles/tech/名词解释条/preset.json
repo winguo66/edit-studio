@@ -1,0 +1,9 @@
+{
+  "name": "名词解释条",
+  "type": "techDefine",
+  "duration": 3,
+  "motion": true,
+  "desc": "口播时冒出一个绿底名词（打字出现），后面展开「= 解释」白框",
+  "params": {},
+  "when": "说到黑话 / 自创词 / 缩写时给它下定义"
+}

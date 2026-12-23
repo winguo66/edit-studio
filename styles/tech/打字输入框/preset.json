@@ -1,0 +1,9 @@
+{
+  "name": "打字输入框",
+  "type": "techTyping",
+  "duration": 4,
+  "motion": true,
+  "desc": "圆角输入框里一个字一个字打出来，光标闪，打完右下角出「发送」",
+  "params": {},
+  "when": "演示提示词、私信、邮件、评论具体怎么写"
+}

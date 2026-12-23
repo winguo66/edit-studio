@@ -1,0 +1,11 @@
+{
+  "name": "图标串线",
+  "type": "vlogIconChain",
+  "duration": 3.8,
+  "motion": true,
+  "desc": "底部一条手绘波浪线，说一项就在线上长出一个线稿图标（弹一下），线跟着往前长；上方大字换成当前这一项",
+  "when": "口播在列举（带了什么、做了哪几件事、几个步骤）时，比一条条打字幕更有积累感；3–6 项最好看",
+  "params": {
+    "items": "suitcase 一个行李箱\nslipper 一次性拖鞋\ntoothbrush 一次性牙刷\nbed 一间临时的房间"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "链接在下方",
+  "type": "techLinkBelow",
+  "duration": 2.5,
+  "motion": true,
+  "desc": "黑底窄体粗白字小牌子从下面弹上来，下面一个往下跳的箭头",
+  "params": {},
+  "when": "提到资料、模板、链接时：「放在评论区 / 简介里」"
+}

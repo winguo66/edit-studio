@@ -1,0 +1,9 @@
+node_modules/
+.vite/
+.DS_Store
+__pycache__/
+.remotion/
+projects/*
+!projects/.gitkeep
+studio/src/remotion/fonts/*
+!studio/src/remotion/fonts/SourceHanSansSC-Bold.otf

@@ -1,0 +1,9 @@
+{
+  "name": "人名条",
+  "type": "techNameTag",
+  "duration": 3,
+  "motion": true,
+  "desc": "右下角：小号头衔 + 窄体大写人名，左边红色竖条，从左往右擦出来",
+  "params": {},
+  "when": "采访 / 引用别人的片段第一次出现时"
+}

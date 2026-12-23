@@ -1,0 +1,42 @@
+{
+  "name": "金字横牌",
+  "type": "plaque",
+  "duration": 3,
+  "motion": false,
+  "desc": "青绿→藏蓝渐变圆角牌 + 细金边，金色宋体宽字距（一行版斜体 + 斜体英文；两行版正体）",
+  "when": "俗语 / 金句 / 结论，放在字幕上方",
+  "params": {
+    "text": "一病万事空",
+    "sub": "ALL IS VOID WHEN SICK",
+    "fontSize": 104,
+    "y": 60
+  },
+  "variants": [
+    {
+      "name": "一行+英文",
+      "motion": false,
+      "desc": "青绿→藏蓝渐变圆角牌 + 细金边，金色斜体宋体宽字距 + 斜体英文",
+      "duration": 3,
+      "params": {
+        "text": "一病万事空",
+        "sub": "ALL IS VOID WHEN SICK",
+        "fontSize": 104,
+        "y": 60
+      }
+    },
+    {
+      "name": "两行",
+      "motion": false,
+      "desc": "同款横牌的两行版本，正体，没有英文",
+      "duration": 3.5,
+      "params": {
+        "text": "先整理好你自己的房间/再去拯救世界",
+        "sub": "",
+        "italic": false,
+        "fontSize": 92,
+        "letterSpacing": 0.18,
+        "y": 60
+      }
+    }
+  ]
+}
