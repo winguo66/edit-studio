@@ -45,3 +45,9 @@ Please install Edit Studio for me: https://github.com/winguo66/edit-studio
 </details>
 
 需要 macOS。第一次转写会下载约 1.6 GB 的语音模型。
+
+## 声明
+
+这是个人项目。这里的观点、代码和意见仅代表我自己，不代表我现在或以前的雇主。
+
+*This is a personal project. The views, code, and opinions expressed here are my own and do not represent those of my current or past employers.*
